@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopora – Your Daily Shopping Made Easy</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="header" id="home">
+    <nav class="nav container">
+
+      <!-- Logo -->
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-icon">◈</span>
+        Shopora
+      </a>
+
+      <!-- Mobile menu toggle (CSS-only checkbox hack) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Navigation links -->
+      <ul class="nav__links">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#products" class="nav__link">Products</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#products" class="nav__cta">Shop Now</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+
+      <!-- Background image via CSS but also a visible img for SEO -->
+      <img
+        src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1600&auto=format&fit=crop"
+        alt="Shopora hero shopping scene"
+        class="hero__bg-img"
+        loading="eager"
+      />
+
+      <div class="hero__content container">
+        <p class="hero__eyebrow">New Season. New Deals.</p>
+        <h1 class="hero__heading">Welcome to<br /><em>Shopora</em></h1>
+        <p class="hero__sub">Your daily shopping made easy — discover thousands of products, curated just for you.</p>
+        <div class="hero__actions">
+          <a href="#products" class="btn btn--primary">Shop Now →</a>
+          <a href="#about" class="btn btn--ghost">Learn More</a>
+        </div>
+
+        <!-- Stats strip -->
+        <div class="hero__stats">
+          <div class="stat">
+            <strong>12K+</strong>
+            <span>Products</span>
+          </div>
+          <div class="stat">
+            <strong>98%</strong>
+            <span>Happy Buyers</span>
+          </div>
+          <div class="stat">
+            <strong>Free</strong>
+            <span>Shipping Over $50</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE STRIP ===== -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Free Returns</span><span>◈</span>
+        <span>Secure Checkout</span><span>◈</span>
+        <span>New Arrivals Weekly</span><span>◈</span>
+        <span>Exclusive Members Deals</span><span>◈</span>
+        <span>Free Returns</span><span>◈</span>
+        <span>Secure Checkout</span><span>◈</span>
+        <span>New Arrivals Weekly</span><span>◈</span>
+        <span>Exclusive Members Deals</span><span>◈</span>
+      </div>
+    </div>
+
+    <!-- ===== PRODUCTS SECTION ===== -->
+    <section class="products" id="products">
+      <div class="container">
+
+        <!-- Section header -->
+        <div class="section-header">
+          <p class="section-eyebrow">Hand-Picked for You</p>
+          <h2 class="section-title">Featured Products</h2>
+          <p class="section-desc">Explore our carefully curated selection of everyday essentials and trending finds.</p>
+        </div>
+
+        <!-- Category filters (CSS-only radio tabs) -->
+        <div class="filter-tabs" role="group" aria-label="Product categories">
+          <input type="radio" name="cat" id="cat-all" class="filter-radio" checked />
+          <label for="cat-all" class="filter-label">All</label>
+
+          <input type="radio" name="cat" id="cat-fashion" class="filter-radio" />
+          <label for="cat-fashion" class="filter-label">Fashion</label>
+
+          <input type="radio" name="cat" id="cat-home" class="filter-radio" />
+          <label for="cat-home" class="filter-label">Home</label>
+
+          <input type="radio" name="cat" id="cat-tech" class="filter-radio" />
+          <label for="cat-tech" class="filter-label">Tech</label>
+        </div>
+
+        <!-- Products grid -->
+        <div class="products__grid">
+
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop"
+                alt="Premium Watch"
+                class="card__img"
+                loading="lazy"
+              />
+              <span class="card__badge">New</span>
+              <button class="card__wishlist" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">Accessories</p>
+              <h3 class="card__name">Premium Minimalist Watch</h3>
+              <div class="card__meta">
+                <span class="card__stars">★★★★★</span>
+                <span class="card__reviews">(128)</span>
+              </div>
+              <div class="card__footer">
+                <span class="card__price">$129.00</span>
+                <a href="#products" class="btn btn--card">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=600&auto=format&fit=crop"
+                alt="Skincare Set"
+                class="card__img"
+                loading="lazy"
+              />
+              <span class="card__badge card__badge--sale">−20%</span>
+              <button class="card__wishlist" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">Beauty</p>
+              <h3 class="card__name">Glow Skincare Set</h3>
+              <div class="card__meta">
+                <span class="card__stars">★★★★☆</span>
+                <span class="card__reviews">(94)</span>
+              </div>
+              <div class="card__footer">
+                <span class="card__price">$64.00 <del class="card__old-price">$80</del></span>
+                <a href="#products" class="btn btn--card">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&auto=format&fit=crop"
+                alt="Running Shoes"
+                class="card__img"
+                loading="lazy"
+              />
+              <button class="card__wishlist" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">Footwear</p>
+              <h3 class="card__name">AirStride Running Shoes</h3>
+              <div class="card__meta">
+                <span class="card__stars">★★★★★</span>
+                <span class="card__reviews">(312)</span>
+              </div>
+              <div class="card__footer">
+                <span class="card__price">$89.00</span>
+                <a href="#products" class="btn btn--card">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&auto=format&fit=crop"
+                alt="Instant Camera"
+                class="card__img"
+                loading="lazy"
+              />
+              <span class="card__badge">Trending</span>
+              <button class="card__wishlist" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">Electronics</p>
+              <h3 class="card__name">Retro Instant Camera</h3>
+              <div class="card__meta">
+                <span class="card__stars">★★★★☆</span>
+                <span class="card__reviews">(67)</span>
+              </div>
+              <div class="card__footer">
+                <span class="card__price">$74.99</span>
+                <a href="#products" class="btn btn--card">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop"
+                alt="Modern Sofa"
+                class="card__img"
+                loading="lazy"
+              />
+              <button class="card__wishlist" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">Furniture</p>
+              <h3 class="card__name">Nordic Cloud Sofa</h3>
+              <div class="card__meta">
+                <span class="card__stars">★★★★★</span>
+                <span class="card__reviews">(45)</span>
+              </div>
+              <div class="card__footer">
+                <span class="card__price">$499.00</span>
+                <a href="#products" class="btn btn--card">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600&auto=format&fit=crop"
+                alt="Leather Backpack"
+                class="card__img"
+                loading="lazy"
+              />
+              <span class="card__badge card__badge--sale">Best Seller</span>
+              <button class="card__wishlist" aria-label="Add to wishlist">♡</button>
+            </div>
+            <div class="card__body">
+              <p class="card__cat">Bags</p>
+              <h3 class="card__name">Urban Leather Backpack</h3>
+              <div class="card__meta">
+                <span class="card__stars">★★★★★</span>
+                <span class="card__reviews">(203)</span>
+              </div>
+              <div class="card__footer">
+                <span class="card__price">$149.00</span>
+                <a href="#products" class="btn btn--card">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /products__grid -->
+
+        <div class="products__more">
+          <a href="#products" class="btn btn--outline">View All Products →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== FEATURES STRIP ===== -->
+    <section class="features">
+      <div class="container features__grid">
+
+        <div class="feature">
+          <div class="feature__icon">🚚</div>
+          <h4 class="feature__title">Free Shipping</h4>
+          <p class="feature__desc">On orders over $50 — delivered right to your door.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature__icon">🔒</div>
+          <h4 class="feature__title">Secure Payment</h4>
+          <p class="feature__desc">256-bit SSL encryption on every transaction.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature__icon">↩️</div>
+          <h4 class="feature__title">Easy Returns</h4>
+          <p class="feature__desc">30-day hassle-free return policy, no questions asked.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature__icon">🎧</div>
+          <h4 class="feature__title">24/7 Support</h4>
+          <p class="feature__desc">Our team is always here to help you, any time.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+
+        <div class="about__image-col">
+          <div class="about__img-frame">
+            <img
+              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&auto=format&fit=crop"
+              alt="Shopora shopping experience"
+              class="about__img"
+              loading="lazy"
+            />
+          </div>
+          <div class="about__badge-float">
+            <strong>2026</strong>
+            <span>Founded</span>
+          </div>
+        </div>
+
+        <div class="about__text-col">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">We Make Shopping Feel Good</h2>
+          <p class="about__para">
+            Shopora was born from a simple idea: shopping should be a joy, not a chore. Founded in 2019, we set out to create an online destination where quality, affordability, and convenience live together under one roof.
+          </p>
+          <p class="about__para">
+            From everyday essentials to premium finds, every product in our catalog is vetted by our team of buyers who care deeply about what lands in your hands. We believe in transparent pricing, ethical sourcing, and building a community of happy shoppers.
+          </p>
+          <ul class="about__list">
+            <li>✓ Over 12,000 curated products</li>
+            <li>✓ Partnered with 300+ trusted brands</li>
+            <li>✓ 1 million+ orders delivered worldwide</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary">Get in Touch</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Real Reviews</p>
+          <h2 class="section-title">What Our Shoppers Say</h2>
+        </div>
+
+        <div class="testimonials__grid">
+
+          <blockquote class="testimonial">
+            <p class="testimonial__text">"Shopora completely changed how I shop online. The quality is consistently amazing and delivery is always on time!"</p>
+            <footer class="testimonial__author">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sara M." class="testimonial__avatar" loading="lazy" />
+              <div>
+                <strong>Zaima Rahman</strong>
+                <span>Dhaka,Bangladesh</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p class="testimonial__text">"I love the curated collections. It's like having a personal shopper who just gets my style. Highly recommend!"</p>
+            <footer class="testimonial__author">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="James K." class="testimonial__avatar" loading="lazy" />
+              <div>
+                <strong>Ashik(Joker)</strong>
+                <span>Chandgaon,Chittagong</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p class="testimonial__text">"The return process was incredibly smooth. Customer support was helpful and the whole experience felt premium."</p>
+            <footer class="testimonial__author">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Priya S." class="testimonial__avatar" loading="lazy" />
+              <div>
+                <strong>Shawon Absar</strong>
+                <span>Kumira,Shitakunda,Chittagong</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER BANNER ===== -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <div>
+          <h2 class="newsletter__title">Don't Miss a Deal</h2>
+          <p class="newsletter__sub">Subscribe and get 15% off your first order.</p>
+        </div>
+        <form class="newsletter__form" onsubmit="return false;" action="#">
+          <input type="email" class="newsletter__input" placeholder="Enter your email address" required aria-label="Email address" />
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact__inner">
+
+        <div class="contact__info">
+          <p class="section-eyebrow">Reach Out</p>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="contact__desc">Have a question or feedback? We'd love to hear from you. Fill in the form and our team will get back to you within 24 hours.</p>
+
+          <ul class="contact__details">
+            <li>
+              <span class="contact__icon">📍</span>
+              <span>301/302,Khulshi crown center,Khulshi,Chittagong</span>
+            </li>
+            <li>
+              <span class="contact__icon">📞</span>
+              <span>01793713965</span>
+            </li>
+            <li>
+              <span class="contact__icon">✉️</span>
+              <span>hello@shopora.com</span>
+            </li>
+          </ul>
+
+          <div class="contact__socials">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="Instagram">⬡</a>
+            <a href="#" class="social-link" aria-label="Pinterest">P</a>
+          </div>
+        </div>
+
+        <!-- Contact form (HTML + CSS only) -->
+        <form class="contact__form" action="#" onsubmit="return false;">
+          <div class="form-group">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Jonayed Ahmed" required />
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="jonayed@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" id="subject" name="subject" class="form-control" placeholder="How can we help?" />
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-control form-control--textarea" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message →</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__top">
+
+        <!-- Brand col -->
+        <div class="footer__col footer__col--brand">
+          <a href="#home" class="nav__logo nav__logo--footer">
+            <span class="nav__logo-icon">◈</span>
+            Shopora
+          </a>
+          <p class="footer__tagline">Your daily shopping destination — curated, convenient, and always quality.</p>
+          <div class="footer__socials">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="Instagram">⬡</a>
+            <a href="#" class="social-link" aria-label="Pinterest">P</a>
+          </div>
+        </div>
+
+        <!-- Shop col -->
+        <div class="footer__col">
+          <h5 class="footer__heading">Shop</h5>
+          <ul class="footer__links">
+            <li><a href="#products">New Arrivals</a></li>
+            <li><a href="#products">Best Sellers</a></li>
+            <li><a href="#products">Sale Items</a></li>
+            <li><a href="#products">Gift Cards</a></li>
+          </ul>
+        </div>
+
+        <!-- Help col -->
+        <div class="footer__col">
+          <h5 class="footer__heading">Help</h5>
+          <ul class="footer__links">
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns & Refunds</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal col -->
+        <div class="footer__col">
+          <h5 class="footer__heading">Legal</h5>
+          <ul class="footer__links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+
+      </div><!-- /footer__top -->
+
+      <div class="footer__bottom">
+        <p>© 2026 Shopora. All rights reserved.</p>
+        <p class="footer__payment">We accept: <strong>Visa · Mastercard · PayPal · Apple Pay</strong></p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
